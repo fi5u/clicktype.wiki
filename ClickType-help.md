@@ -1,4 +1,4 @@
-ClickType allows typing by selecting characters or suggested words with just a space bar click. It uses predictive logic to suggest appropriate words, as well as words that are common for the user.
+For some people, typing on a traditional keyboard may be difficult. However, if they can press a single key, then they are able to write text with ClickType. By cycling through rows of letters and predicted words, the user can select them by just pressing the space bar and type out full sentences.
 
 ## To use
 
@@ -13,6 +13,12 @@ It is not possible to type directly into the text box, however the keys in the g
 The row at the very bottom of the screen contains symbols showing what function keys represent, as well as the current selector timing speed.
 
 Providing you're not using ClickType in an incognito window, and you do not clear the cache, the text content should persist between browser sessions.
+
+## Predicted words
+
+The predicted words shown are based on a combination of sentence order logic and user history. Common sentences are saved and used to show predictions.
+
+Word predictions are available only in English.
 
 ## Contact
 
