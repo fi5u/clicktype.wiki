@@ -14,7 +14,7 @@ The row at the very bottom of the screen contains symbols showing what function 
 
 Providing you're not using ClickType in an incognito window, and you do not clear the cache, the text content should persist between browser sessions.
 
-Contact
+## Contact
 
 Please file an issue ☝️ if you have any comments or suggestions.
 
