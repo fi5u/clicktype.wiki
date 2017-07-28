@@ -24,4 +24,4 @@ Word predictions are available only in English.
 
 Please file an issue ☝️ if you have any comments or suggestions.
 
-[Go to ClickType](https://fi5u.github.io/Click-Type/).
+[Go to ClickType](https://fi5u.github.io/clicktype/).
