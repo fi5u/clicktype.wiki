@@ -20,6 +20,10 @@ The predicted words shown are based on a combination of sentence order logic and
 
 Word predictions are available only in English.
 
+## Puck.js
+
+ClickType has been designed to work with the physical Bluetooth button [Puck.js](https://www.puck-js.com). Once connected from the menu bar, you can use the Puck.js button rather than the keyboard's space bar to write. This allows you to be further from the computer keyboard, and may be more comfortable to use.
+
 ## Contact
 
 Please file an issue ☝️ if you have any comments or suggestions.
